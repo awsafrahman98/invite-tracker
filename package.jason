@@ -1,0 +1,12 @@
+{
+  "name": "falcon-invite-tracker",
+  "version": "1.0.0",
+  "description": "Discord Invite Tracker similar to Falcon Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3"
+  }
+}
